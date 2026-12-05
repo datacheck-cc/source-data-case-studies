@@ -12,7 +12,7 @@ Automated rule-based tabular screening excerpts (`01_TopPriority_B0` and `02_Str
 ## Interactive Web Tools & Documentation / 在线工具与规范入口
 
 - **Source Data Precheck (Local Read-Only Workbook Inspector)**:
-  - 中文：[https://datacheck.cc/tools/source-data-precheck](https://datacheck.cc/tools/source-data-precheck) (`100%` browser-local ZIP/XML/CSV inventory, zero upload, zero float conversion)
+  - 中文：[https://datacheck.cc/tools/source-data-precheck](https://datacheck.cc/tools/source-data-precheck) (fully browser-local ZIP/XML/CSV inventory, zero upload, zero float conversion)
   - English: [https://datacheck.cc/en/tools/source-data-precheck](https://datacheck.cc/en/tools/source-data-precheck)
 - **Pure-BigInt GRIM Consistency Calculator**:
   - 中文：[https://datacheck.cc/tools/grim-test](https://datacheck.cc/tools/grim-test)
