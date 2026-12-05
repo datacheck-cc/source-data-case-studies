@@ -1,0 +1,2201 @@
+{
+  "count": 244,
+  "vectors": [
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "63",
+      "upperSum": "62",
+      "nearestMean": "3.15"
+    },
+    {
+      "meanText": "3.15",
+      "scale": 2,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "63",
+      "upperSum": "63",
+      "nearestMean": "3.15"
+    },
+    {
+      "meanText": "5.19",
+      "scale": 2,
+      "n": 28,
+      "possible": false,
+      "lowerSum": "146",
+      "upperSum": "145",
+      "nearestMean": "5.18"
+    },
+    {
+      "meanText": "2.50",
+      "scale": 2,
+      "n": 12,
+      "possible": true,
+      "lowerSum": "30",
+      "upperSum": "30",
+      "nearestMean": "2.50"
+    },
+    {
+      "meanText": "4.21",
+      "scale": 2,
+      "n": 17,
+      "possible": false,
+      "lowerSum": "72",
+      "upperSum": "71",
+      "nearestMean": "4.18"
+    },
+    {
+      "meanText": "1.01",
+      "scale": 2,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "100",
+      "upperSum": "100",
+      "nearestMean": "1.01"
+    },
+    {
+      "meanText": "3.10",
+      "scale": 2,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "62",
+      "upperSum": "62",
+      "nearestMean": "3.10"
+    },
+    {
+      "meanText": "3.10",
+      "scale": 2,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "59",
+      "upperSum": "58",
+      "nearestMean": "3.11"
+    },
+    {
+      "meanText": "0.00",
+      "scale": 2,
+      "n": 1,
+      "possible": true,
+      "lowerSum": "0",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.00",
+      "scale": 2,
+      "n": 5,
+      "possible": true,
+      "lowerSum": "0",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.00",
+      "scale": 2,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "0",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "4.000",
+      "scale": 3,
+      "n": 7,
+      "possible": true,
+      "lowerSum": "28",
+      "upperSum": "28",
+      "nearestMean": "4.000"
+    },
+    {
+      "meanText": "-0.00",
+      "scale": 2,
+      "n": 1,
+      "possible": true,
+      "lowerSum": "0",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "-0.00",
+      "scale": 2,
+      "n": 15,
+      "possible": true,
+      "lowerSum": "0",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "10.0",
+      "scale": 1,
+      "n": 3,
+      "possible": true,
+      "lowerSum": "30",
+      "upperSum": "30",
+      "nearestMean": "10.0"
+    },
+    {
+      "meanText": "10.0",
+      "scale": 1,
+      "n": 7,
+      "possible": true,
+      "lowerSum": "70",
+      "upperSum": "70",
+      "nearestMean": "10.0"
+    },
+    {
+      "meanText": "0.5",
+      "scale": 1,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0"
+    },
+    {
+      "meanText": "0.5",
+      "scale": 1,
+      "n": 2,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.5"
+    },
+    {
+      "meanText": "0.5",
+      "scale": 1,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "2",
+      "upperSum": "1",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.5",
+      "scale": 1,
+      "n": 4,
+      "possible": true,
+      "lowerSum": "2",
+      "upperSum": "2",
+      "nearestMean": "0.5"
+    },
+    {
+      "meanText": "0.25",
+      "scale": 2,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.25",
+      "scale": 2,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.33"
+    },
+    {
+      "meanText": "0.25",
+      "scale": 2,
+      "n": 4,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.25"
+    },
+    {
+      "meanText": "0.25",
+      "scale": 2,
+      "n": 5,
+      "possible": false,
+      "lowerSum": "2",
+      "upperSum": "1",
+      "nearestMean": "0.20"
+    },
+    {
+      "meanText": "0.05",
+      "scale": 2,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.05",
+      "scale": 2,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.09"
+    },
+    {
+      "meanText": "0.05",
+      "scale": 2,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.05"
+    },
+    {
+      "meanText": "-0.5",
+      "scale": 1,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "0",
+      "upperSum": "-1",
+      "nearestMean": "-1.0"
+    },
+    {
+      "meanText": "-0.5",
+      "scale": 1,
+      "n": 2,
+      "possible": true,
+      "lowerSum": "-1",
+      "upperSum": "-1",
+      "nearestMean": "-0.5"
+    },
+    {
+      "meanText": "-0.5",
+      "scale": 1,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "-1",
+      "upperSum": "-2",
+      "nearestMean": "-0.7"
+    },
+    {
+      "meanText": "-0.5",
+      "scale": 1,
+      "n": 4,
+      "possible": true,
+      "lowerSum": "-2",
+      "upperSum": "-2",
+      "nearestMean": "-0.5"
+    },
+    {
+      "meanText": "-0.25",
+      "scale": 2,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "0",
+      "upperSum": "-1",
+      "nearestMean": "-0.50"
+    },
+    {
+      "meanText": "-0.25",
+      "scale": 2,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "0",
+      "upperSum": "-1",
+      "nearestMean": "-0.33"
+    },
+    {
+      "meanText": "-0.25",
+      "scale": 2,
+      "n": 4,
+      "possible": true,
+      "lowerSum": "-1",
+      "upperSum": "-1",
+      "nearestMean": "-0.25"
+    },
+    {
+      "meanText": "-0.25",
+      "scale": 2,
+      "n": 5,
+      "possible": false,
+      "lowerSum": "-1",
+      "upperSum": "-2",
+      "nearestMean": "-0.20"
+    },
+    {
+      "meanText": "-0.05",
+      "scale": 2,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "0",
+      "upperSum": "-1",
+      "nearestMean": "-0.10"
+    },
+    {
+      "meanText": "-0.05",
+      "scale": 2,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "0",
+      "upperSum": "-1",
+      "nearestMean": "-0.09"
+    },
+    {
+      "meanText": "-0.05",
+      "scale": 2,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "-1",
+      "upperSum": "-1",
+      "nearestMean": "-0.05"
+    },
+    {
+      "meanText": "-3.13",
+      "scale": 2,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "-62",
+      "upperSum": "-63",
+      "nearestMean": "-3.15"
+    },
+    {
+      "meanText": "-3.15",
+      "scale": 2,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "-63",
+      "upperSum": "-63",
+      "nearestMean": "-3.15"
+    },
+    {
+      "meanText": "-1.234",
+      "scale": 3,
+      "n": 50,
+      "possible": false,
+      "lowerSum": "-61",
+      "upperSum": "-62",
+      "nearestMean": "-1.240"
+    },
+    {
+      "meanText": "-2.75",
+      "scale": 2,
+      "n": 6,
+      "possible": false,
+      "lowerSum": "-16",
+      "upperSum": "-17",
+      "nearestMean": "-2.83"
+    },
+    {
+      "meanText": "-0.01",
+      "scale": 2,
+      "n": 50,
+      "possible": false,
+      "lowerSum": "0",
+      "upperSum": "-1",
+      "nearestMean": "-0.02"
+    },
+    {
+      "meanText": "3.13e0",
+      "scale": 2,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "63",
+      "upperSum": "62",
+      "nearestMean": "3.15"
+    },
+    {
+      "meanText": "3.15e0",
+      "scale": 2,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "63",
+      "upperSum": "63",
+      "nearestMean": "3.15"
+    },
+    {
+      "meanText": "1.25e-1",
+      "scale": 3,
+      "n": 8,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.125"
+    },
+    {
+      "meanText": "1.25e-1",
+      "scale": 3,
+      "n": 7,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.143"
+    },
+    {
+      "meanText": "2.5e1",
+      "scale": 0,
+      "n": 3,
+      "possible": true,
+      "lowerSum": "74",
+      "upperSum": "76",
+      "nearestMean": "25"
+    },
+    {
+      "meanText": "2.50e1",
+      "scale": 1,
+      "n": 2,
+      "possible": true,
+      "lowerSum": "50",
+      "upperSum": "50",
+      "nearestMean": "25.0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 1,
+      "possible": true,
+      "lowerSum": "0",
+      "upperSum": "0",
+      "nearestMean": "0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 2,
+      "possible": true,
+      "lowerSum": "0",
+      "upperSum": "0",
+      "nearestMean": "0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 3,
+      "possible": true,
+      "lowerSum": "-1",
+      "upperSum": "1",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 9,
+      "possible": true,
+      "lowerSum": "-4",
+      "upperSum": "4",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 10,
+      "possible": true,
+      "lowerSum": "-4",
+      "upperSum": "4",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 11,
+      "possible": true,
+      "lowerSum": "-5",
+      "upperSum": "5",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 19,
+      "possible": true,
+      "lowerSum": "-9",
+      "upperSum": "9",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "-9",
+      "upperSum": "9",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "-49",
+      "upperSum": "49",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "-49",
+      "upperSum": "49",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "-50",
+      "upperSum": "50",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "-499",
+      "upperSum": "499",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "-499",
+      "upperSum": "499",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "0",
+      "scale": 0,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "-500",
+      "upperSum": "500",
+      "nearestMean": "-0"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 1,
+      "possible": true,
+      "lowerSum": "3",
+      "upperSum": "3",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 2,
+      "possible": true,
+      "lowerSum": "5",
+      "upperSum": "6",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 3,
+      "possible": true,
+      "lowerSum": "8",
+      "upperSum": "10",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 9,
+      "possible": true,
+      "lowerSum": "23",
+      "upperSum": "31",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 10,
+      "possible": true,
+      "lowerSum": "25",
+      "upperSum": "34",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 11,
+      "possible": true,
+      "lowerSum": "28",
+      "upperSum": "38",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 19,
+      "possible": true,
+      "lowerSum": "48",
+      "upperSum": "66",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "50",
+      "upperSum": "69",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "248",
+      "upperSum": "346",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "250",
+      "upperSum": "349",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "253",
+      "upperSum": "353",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "2498",
+      "upperSum": "3496",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "2500",
+      "upperSum": "3499",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "3",
+      "scale": 0,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "2503",
+      "upperSum": "3503",
+      "nearestMean": "3"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 1,
+      "possible": true,
+      "lowerSum": "-4",
+      "upperSum": "-4",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 2,
+      "possible": true,
+      "lowerSum": "-8",
+      "upperSum": "-7",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 3,
+      "possible": true,
+      "lowerSum": "-13",
+      "upperSum": "-11",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 9,
+      "possible": true,
+      "lowerSum": "-40",
+      "upperSum": "-32",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 10,
+      "possible": true,
+      "lowerSum": "-44",
+      "upperSum": "-35",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 11,
+      "possible": true,
+      "lowerSum": "-49",
+      "upperSum": "-39",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 19,
+      "possible": true,
+      "lowerSum": "-85",
+      "upperSum": "-67",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "-89",
+      "upperSum": "-70",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "-445",
+      "upperSum": "-347",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "-449",
+      "upperSum": "-350",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "-454",
+      "upperSum": "-354",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "-4495",
+      "upperSum": "-3497",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "-4499",
+      "upperSum": "-3500",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "-4",
+      "scale": 0,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "-4504",
+      "upperSum": "-3504",
+      "nearestMean": "-4"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.5"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 3,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 9,
+      "possible": true,
+      "lowerSum": "3",
+      "upperSum": "3",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 10,
+      "possible": true,
+      "lowerSum": "3",
+      "upperSum": "3",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 11,
+      "possible": true,
+      "lowerSum": "3",
+      "upperSum": "3",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 19,
+      "possible": true,
+      "lowerSum": "5",
+      "upperSum": "6",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "5",
+      "upperSum": "6",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "25",
+      "upperSum": "34",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "25",
+      "upperSum": "34",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "26",
+      "upperSum": "35",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "250",
+      "upperSum": "349",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "250",
+      "upperSum": "349",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "0.3",
+      "scale": 1,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "251",
+      "upperSum": "350",
+      "nearestMean": "0.3"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "4",
+      "upperSum": "3",
+      "nearestMean": "3.0"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "7",
+      "upperSum": "6",
+      "nearestMean": "3.0"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "10",
+      "upperSum": "9",
+      "nearestMean": "3.0"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 9,
+      "possible": true,
+      "lowerSum": "28",
+      "upperSum": "28",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 10,
+      "possible": true,
+      "lowerSum": "31",
+      "upperSum": "31",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 11,
+      "possible": true,
+      "lowerSum": "34",
+      "upperSum": "34",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 19,
+      "possible": true,
+      "lowerSum": "58",
+      "upperSum": "59",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "61",
+      "upperSum": "62",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "302",
+      "upperSum": "311",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "305",
+      "upperSum": "314",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "309",
+      "upperSum": "318",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "3047",
+      "upperSum": "3146",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "3050",
+      "upperSum": "3149",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "3.1",
+      "scale": 1,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "3054",
+      "upperSum": "3153",
+      "nearestMean": "3.1"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "-2",
+      "upperSum": "-3",
+      "nearestMean": "-2.0"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "-4",
+      "upperSum": "-5",
+      "nearestMean": "-2.5"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "-7",
+      "upperSum": "-8",
+      "nearestMean": "-2.3"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 9,
+      "possible": true,
+      "lowerSum": "-22",
+      "upperSum": "-22",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 10,
+      "possible": true,
+      "lowerSum": "-24",
+      "upperSum": "-24",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 11,
+      "possible": true,
+      "lowerSum": "-26",
+      "upperSum": "-26",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 19,
+      "possible": true,
+      "lowerSum": "-46",
+      "upperSum": "-45",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 20,
+      "possible": true,
+      "lowerSum": "-48",
+      "upperSum": "-47",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "-242",
+      "upperSum": "-233",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "-244",
+      "upperSum": "-235",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "-247",
+      "upperSum": "-238",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "-2447",
+      "upperSum": "-2348",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "-2449",
+      "upperSum": "-2350",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "-2.4",
+      "scale": 1,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "-2452",
+      "upperSum": "-2353",
+      "nearestMean": "-2.4"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.00"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.05"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.05"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "3",
+      "upperSum": "3",
+      "nearestMean": "0.03"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "3",
+      "upperSum": "3",
+      "nearestMean": "0.03"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "3",
+      "upperSum": "3",
+      "nearestMean": "0.03"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "25",
+      "upperSum": "34",
+      "nearestMean": "0.03"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "25",
+      "upperSum": "34",
+      "nearestMean": "0.03"
+    },
+    {
+      "meanText": "0.03",
+      "scale": 2,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "26",
+      "upperSum": "35",
+      "nearestMean": "0.03"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "4",
+      "upperSum": "3",
+      "nearestMean": "3.00"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "7",
+      "upperSum": "6",
+      "nearestMean": "3.00"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "10",
+      "upperSum": "9",
+      "nearestMean": "3.00"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "29",
+      "upperSum": "28",
+      "nearestMean": "3.11"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "32",
+      "upperSum": "31",
+      "nearestMean": "3.10"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "35",
+      "upperSum": "34",
+      "nearestMean": "3.09"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "60",
+      "upperSum": "59",
+      "nearestMean": "3.11"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "310",
+      "upperSum": "310",
+      "nearestMean": "3.13"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "313",
+      "upperSum": "313",
+      "nearestMean": "3.13"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "316",
+      "upperSum": "316",
+      "nearestMean": "3.13"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "3122",
+      "upperSum": "3131",
+      "nearestMean": "3.13"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "3125",
+      "upperSum": "3134",
+      "nearestMean": "3.13"
+    },
+    {
+      "meanText": "3.13",
+      "scale": 2,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "3129",
+      "upperSum": "3138",
+      "nearestMean": "3.13"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "-1",
+      "upperSum": "-2",
+      "nearestMean": "-1.00"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "-2",
+      "upperSum": "-3",
+      "nearestMean": "-1.00"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "-3",
+      "upperSum": "-4",
+      "nearestMean": "-1.00"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "-9",
+      "upperSum": "-10",
+      "nearestMean": "-1.11"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "-10",
+      "upperSum": "-11",
+      "nearestMean": "-1.10"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "-11",
+      "upperSum": "-12",
+      "nearestMean": "-1.09"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "-20",
+      "upperSum": "-21",
+      "nearestMean": "-1.05"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "-21",
+      "upperSum": "-22",
+      "nearestMean": "-1.05"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 99,
+      "possible": true,
+      "lowerSum": "-106",
+      "upperSum": "-106",
+      "nearestMean": "-1.07"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 100,
+      "possible": true,
+      "lowerSum": "-107",
+      "upperSum": "-107",
+      "nearestMean": "-1.07"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 101,
+      "possible": true,
+      "lowerSum": "-108",
+      "upperSum": "-108",
+      "nearestMean": "-1.07"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "-1073",
+      "upperSum": "-1064",
+      "nearestMean": "-1.07"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "-1074",
+      "upperSum": "-1065",
+      "nearestMean": "-1.07"
+    },
+    {
+      "meanText": "-1.07",
+      "scale": 2,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "-1076",
+      "upperSum": "-1067",
+      "nearestMean": "-1.07"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 99,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 100,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 101,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.000"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.001"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.001"
+    },
+    {
+      "meanText": "0.001",
+      "scale": 3,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "1",
+      "upperSum": "1",
+      "nearestMean": "0.001"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "3",
+      "upperSum": "2",
+      "nearestMean": "2.000"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "5",
+      "upperSum": "4",
+      "nearestMean": "2.500"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "8",
+      "upperSum": "7",
+      "nearestMean": "2.333"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "22",
+      "upperSum": "21",
+      "nearestMean": "2.333"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "24",
+      "upperSum": "23",
+      "nearestMean": "2.300"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "26",
+      "upperSum": "25",
+      "nearestMean": "2.364"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "45",
+      "upperSum": "44",
+      "nearestMean": "2.368"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "47",
+      "upperSum": "46",
+      "nearestMean": "2.350"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 99,
+      "possible": false,
+      "lowerSum": "233",
+      "upperSum": "232",
+      "nearestMean": "2.343"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 100,
+      "possible": false,
+      "lowerSum": "235",
+      "upperSum": "234",
+      "nearestMean": "2.340"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 101,
+      "possible": false,
+      "lowerSum": "237",
+      "upperSum": "236",
+      "nearestMean": "2.347"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "2343",
+      "upperSum": "2343",
+      "nearestMean": "2.345"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "2345",
+      "upperSum": "2345",
+      "nearestMean": "2.345"
+    },
+    {
+      "meanText": "2.345",
+      "scale": 3,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "2347",
+      "upperSum": "2347",
+      "nearestMean": "2.345"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "0",
+      "upperSum": "-1",
+      "nearestMean": "-1.000"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "-1",
+      "upperSum": "-2",
+      "nearestMean": "-0.500"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "-1",
+      "upperSum": "-2",
+      "nearestMean": "-0.667"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "-5",
+      "upperSum": "-6",
+      "nearestMean": "-0.667"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "-6",
+      "upperSum": "-7",
+      "nearestMean": "-0.600"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "-6",
+      "upperSum": "-7",
+      "nearestMean": "-0.636"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "-11",
+      "upperSum": "-12",
+      "nearestMean": "-0.632"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "-12",
+      "upperSum": "-13",
+      "nearestMean": "-0.650"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 99,
+      "possible": false,
+      "lowerSum": "-61",
+      "upperSum": "-62",
+      "nearestMean": "-0.626"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 100,
+      "possible": false,
+      "lowerSum": "-62",
+      "upperSum": "-63",
+      "nearestMean": "-0.630"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 101,
+      "possible": false,
+      "lowerSum": "-63",
+      "upperSum": "-64",
+      "nearestMean": "-0.624"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 999,
+      "possible": true,
+      "lowerSum": "-624",
+      "upperSum": "-624",
+      "nearestMean": "-0.625"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 1000,
+      "possible": true,
+      "lowerSum": "-625",
+      "upperSum": "-625",
+      "nearestMean": "-0.625"
+    },
+    {
+      "meanText": "-0.625",
+      "scale": 3,
+      "n": 1001,
+      "possible": true,
+      "lowerSum": "-626",
+      "upperSum": "-626",
+      "nearestMean": "-0.625"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 99,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 100,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 101,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 999,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 1000,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "0.0005",
+      "scale": 4,
+      "n": 1001,
+      "possible": false,
+      "lowerSum": "1",
+      "upperSum": "0",
+      "nearestMean": "0.0000"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 1,
+      "possible": false,
+      "lowerSum": "2",
+      "upperSum": "1",
+      "nearestMean": "1.0000"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 2,
+      "possible": false,
+      "lowerSum": "3",
+      "upperSum": "2",
+      "nearestMean": "1.0000"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 3,
+      "possible": false,
+      "lowerSum": "4",
+      "upperSum": "3",
+      "nearestMean": "1.3333"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 9,
+      "possible": false,
+      "lowerSum": "12",
+      "upperSum": "11",
+      "nearestMean": "1.2222"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 10,
+      "possible": false,
+      "lowerSum": "13",
+      "upperSum": "12",
+      "nearestMean": "1.2000"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 11,
+      "possible": false,
+      "lowerSum": "14",
+      "upperSum": "13",
+      "nearestMean": "1.2727"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 19,
+      "possible": false,
+      "lowerSum": "24",
+      "upperSum": "23",
+      "nearestMean": "1.2105"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 20,
+      "possible": false,
+      "lowerSum": "25",
+      "upperSum": "24",
+      "nearestMean": "1.2500"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 99,
+      "possible": false,
+      "lowerSum": "123",
+      "upperSum": "122",
+      "nearestMean": "1.2323"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 100,
+      "possible": false,
+      "lowerSum": "124",
+      "upperSum": "123",
+      "nearestMean": "1.2300"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 101,
+      "possible": false,
+      "lowerSum": "125",
+      "upperSum": "124",
+      "nearestMean": "1.2376"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 999,
+      "possible": false,
+      "lowerSum": "1234",
+      "upperSum": "1233",
+      "nearestMean": "1.2342"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 1000,
+      "possible": false,
+      "lowerSum": "1235",
+      "upperSum": "1234",
+      "nearestMean": "1.2340"
+    },
+    {
+      "meanText": "1.2345",
+      "scale": 4,
+      "n": 1001,
+      "possible": false,
+      "lowerSum": "1236",
+      "upperSum": "1235",
+      "nearestMean": "1.2348"
+    }
+  ]
+}

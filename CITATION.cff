@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "DataCheck Source Data Verification Excerpts & Pure-BigInt GRIM Reference"
+message: "If you reference these synthetic/curated verification excerpts or the exact-decimal GRIM implementation, please cite DataCheck."
+type: dataset
+authors:
+  - name: "DataCheck (datacheck.cc)"
+url: "https://datacheck.cc"
+repository-code: "https://github.com/datacheck-cc/source-data-case-studies"
+doi: "10.5281/zenodo.24524868"
+license: "MIT"
+keywords:
+  - "research integrity"
+  - "source data"
+  - "GRIM test"
+  - "numerical consistency"
+  - "exact decimal arithmetic"
