@@ -36,7 +36,7 @@ npm test
 
 ---
 
-## Published Verification Excerpts (228 PNGs)
+## Published Verification Excerpts (286 PNGs)
 
 | Directory | P0 (`B0`) | P1 (`B1`) | Total PNGs | Index |
 | --- | ---: | ---: | ---: | --- |
@@ -44,7 +44,20 @@ npm test
 | [`2026naturecommunications`](./2026naturecommunications/) | 58 | 40 | **98** | [CSV](./2026naturecommunications/00_export_index.csv) |
 | [`2026nature`](./2026nature/) | 89 | 38 | **127** | [CSV](./2026nature/00_export_index.csv) |
 
-Total: **228 PNGs**.
+### Additional Retracted Source Data P0 / P1 PNG Excerpts (58 PNGs)
+
+| Directory | P0 (`B0`) | P1 (`B1`) | Total PNGs |
+| --- | ---: | ---: | ---: |
+| [`retracted_2018_nature`](./retracted_2018_nature/) | 1 | 2 | **3** |
+| [`retracted_2022_nature_metabolism`](./retracted_2022_nature_metabolism/) | 0 | 3 | **3** |
+| [`retracted_2023_nature`](./retracted_2023_nature/) | 0 | 1 | **1** |
+| [`retracted_2023_nature_cancer`](./retracted_2023_nature_cancer/) | 16 | 10 | **26** |
+| [`retracted_2024_nature`](./retracted_2024_nature/) | 3 | 9 | **12** |
+| [`retracted_2024_nature_cell_biology`](./retracted_2024_nature_cell_biology/) | 2 | 0 | **2** |
+| [`retracted_2025_nature_biomedical_engineering`](./retracted_2025_nature_biomedical_engineering/) | 0 | 7 | **7** |
+| [`retracted_2025_nature_microbiology`](./retracted_2025_nature_microbiology/) | 4 | 0 | **4** |
+
+Combined total: **286 PNGs** (`173` P0 + `113` P1).
 
 ---
 
