@@ -12,6 +12,19 @@
 
 ## P0/P1 Exported PNGs
 ### P0 (`01_TopPriority_B0`)
-- [`RE-001_Same-position_duplicates_across_sheets_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/01_TopPriority_B0/RE-001_Same-position_duplicates_across_sheets_Source_Data_ED_Fig.10.png)- [`RE-002_Exact_duplication_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/01_TopPriority_B0/RE-002_Exact_duplication_Source_Data_ED_Fig.10.png)- [`RE-002_Repeated_values_within_one_series_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/01_TopPriority_B0/RE-002_Repeated_values_within_one_series_Source_Data_ED_Fig.10.png)
+
+- [`RE-001_Same-position_duplicates_across_sheets_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/01_TopPriority_B0/RE-001_Same-position_duplicates_across_sheets_Source_Data_ED_Fig.10.png)
+- [`RE-002_Exact_duplication_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/01_TopPriority_B0/RE-002_Exact_duplication_Source_Data_ED_Fig.10.png)
+- [`RE-002_Repeated_values_within_one_series_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/01_TopPriority_B0/RE-002_Repeated_values_within_one_series_Source_Data_ED_Fig.10.png)
+
 ### P1 (`02_StrongSignal_B1`)
-- [`RE-001_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)- [`RE-001_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png)- [`RE-001_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png)- [`RE-002_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-002_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)- [`RE-003_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-003_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png)- [`RE-003_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-003_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png)- [`RE-004_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-004_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)- [`RE-004_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-004_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png)- [`RE-005_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-005_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)
+
+- [`RE-001_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)
+- [`RE-001_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png)
+- [`RE-001_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png)
+- [`RE-002_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-002_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)
+- [`RE-003_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-003_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png)
+- [`RE-003_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-003_Shifted_sequence_reuse_Source_Data_ED_Fig.10.png)
+- [`RE-004_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-004_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)
+- [`RE-004_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-004_Recurring_segments_across_tables_Source_Data_ED_Fig.10.png)
+- [`RE-005_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-005_Local_ratio-vector_reuse_Source_Data_ED_Fig.10.png)

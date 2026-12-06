@@ -12,6 +12,10 @@
 
 ## P0/P1 Exported PNGs
 ### P0 (`01_TopPriority_B0`)
+
 - [`RE-001_High-precision_duplication_across_table_blocks_Figure_3f.png`](./p0_p1_pngs/01_TopPriority_B0/RE-001_High-precision_duplication_across_table_blocks_Figure_3f.png)
+
 ### P1 (`02_StrongSignal_B1`)
-- [`RE-002_Shifted_sequence_reuse_Figure_3c.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-002_Shifted_sequence_reuse_Figure_3c.png)- [`RE-003_Local_ratio-vector_reuse_Figure_3d.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-003_Local_ratio-vector_reuse_Figure_3d.png)
+
+- [`RE-002_Shifted_sequence_reuse_Figure_3c.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-002_Shifted_sequence_reuse_Figure_3c.png)
+- [`RE-003_Local_ratio-vector_reuse_Figure_3d.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-003_Local_ratio-vector_reuse_Figure_3d.png)

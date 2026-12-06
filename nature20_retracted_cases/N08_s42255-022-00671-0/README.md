@@ -12,4 +12,7 @@
 
 ## P0/P1 Exported PNGs
 ### P1 (`02_StrongSignal_B1`)
-- [`RE-001_Exact_duplication_Sheet1.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Exact_duplication_Sheet1.png)- [`RE-001_Local_ratio-vector_reuse_Sheet1.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Local_ratio-vector_reuse_Sheet1.png)- [`RE-002_Constant_difference_Sheet1.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-002_Constant_difference_Sheet1.png)
+
+- [`RE-001_Exact_duplication_Sheet1.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Exact_duplication_Sheet1.png)
+- [`RE-001_Local_ratio-vector_reuse_Sheet1.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Local_ratio-vector_reuse_Sheet1.png)
+- [`RE-002_Constant_difference_Sheet1.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-002_Constant_difference_Sheet1.png)

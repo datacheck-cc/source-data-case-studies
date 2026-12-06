@@ -12,4 +12,6 @@
 
 ## P0/P1 Exported PNGs
 ### P0 (`01_TopPriority_B0`)
-- [`RE-001_High-precision_duplication_across_table_blocks_Foglio1.png`](./p0_p1_pngs/01_TopPriority_B0/RE-001_High-precision_duplication_across_table_blocks_Foglio1.png)- [`RE-001_Repeated_values_within_one_series_Foglio1.png`](./p0_p1_pngs/01_TopPriority_B0/RE-001_Repeated_values_within_one_series_Foglio1.png)
+
+- [`RE-001_High-precision_duplication_across_table_blocks_Foglio1.png`](./p0_p1_pngs/01_TopPriority_B0/RE-001_High-precision_duplication_across_table_blocks_Foglio1.png)
+- [`RE-001_Repeated_values_within_one_series_Foglio1.png`](./p0_p1_pngs/01_TopPriority_B0/RE-001_Repeated_values_within_one_series_Foglio1.png)

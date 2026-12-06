@@ -12,4 +12,5 @@
 
 ## P0/P1 Exported PNGs
 ### P1 (`02_StrongSignal_B1`)
+
 - [`RE-001_Local_ratio-vector_reuse_Fig._5h.png`](./p0_p1_pngs/02_StrongSignal_B1/RE-001_Local_ratio-vector_reuse_Fig._5h.png)
