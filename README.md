@@ -11,15 +11,11 @@ Automated rule-based tabular screening excerpts (`01_TopPriority_B0` and `02_Str
 
 ## Interactive Web Tools & Documentation / 在线工具与规范入口
 
-- **Source Data Precheck (Local Read-Only Workbook Inspector)**:
-  - 中文：[https://datacheck.cc/tools/source-data-precheck](https://datacheck.cc/tools/source-data-precheck) (fully browser-local ZIP/XML/CSV inventory, zero upload, zero float conversion)
-  - English: [https://datacheck.cc/en/tools/source-data-precheck](https://datacheck.cc/en/tools/source-data-precheck)
-- **Pure-BigInt GRIM Consistency Calculator**:
-  - 中文：[https://datacheck.cc/tools/grim-test](https://datacheck.cc/tools/grim-test)
-  - English: [https://datacheck.cc/en/tools/grim-test](https://datacheck.cc/en/tools/grim-test)
-- **Full 58-Rule Deterministic Catalog & Case Study Guides**:
-  - Case Studies: [https://datacheck.cc/source-data-case-studies](https://datacheck.cc/source-data-case-studies) · [English](https://datacheck.cc/en/source-data-case-studies)
-  - Rule Reference: [https://datacheck.cc/rules](https://datacheck.cc/rules) · [English](https://datacheck.cc/en/rules)
+- **[科研原始数据投稿前浏览器本地预检工具（Source Data Precheck）](https://datacheck.cc/tools/source-data-precheck)** · **[Browser-Local Excel & CSV Source Data Precheck Tool](https://datacheck.cc/en/tools/source-data-precheck)** (fully browser-local ZIP/XML/CSV inventory, zero file upload, zero IEEE-754 float conversion)
+- **[纯 BigInt 精确小数 GRIM 均值一致性在线计算器](https://datacheck.cc/tools/grim-test)** · **[Exact-Decimal Pure-BigInt GRIM & GRIMMER Consistency Calculator](https://datacheck.cc/en/tools/grim-test)**
+- **[Nature 系列公开原始数据核查案例与异常图谱](https://datacheck.cc/source-data-case-studies)** · **[Public Retracted Nature Portfolio Source Data Case Studies](https://datacheck.cc/en/source-data-case-studies)**
+- **[58 条确定性科研数据核查规则完整说明](https://datacheck.cc/rules)** · **[58-Rule Deterministic Source Data Verification Catalog](https://datacheck.cc/en/rules)**
+- **Discipline Guides**: [Journal Source Data Check & Submission Workflow](https://datacheck.cc/en/journal-source-data-check) · [ELISA & qPCR Source Data Verification Guide](https://datacheck.cc/en/elisa-qpcr-data-check) · [Clinical Baseline Table 1 Data Integrity Check](https://datacheck.cc/en/clinical-table-1-check)
 
 ---
 
