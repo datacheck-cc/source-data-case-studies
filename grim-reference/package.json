@@ -1,0 +1,27 @@
+{
+  "name": "@datacheck/grim-reference",
+  "version": "1.0.0",
+  "description": "Zero-dependency exact-decimal BigInt GRIM consistency checker matching Python Decimal HALF_UP semantics (no binary floats).",
+  "type": "module",
+  "main": "./grim.mjs",
+  "exports": {
+    ".": "./grim.mjs"
+  },
+  "scripts": {
+    "test": "node --test grim.test.mjs"
+  },
+  "keywords": [
+    "grim-test",
+    "research-integrity",
+    "source-data",
+    "decimal",
+    "bigint"
+  ],
+  "license": "MIT",
+  "homepage": "https://datacheck.cc/tools/grim-test",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datacheck-cc/source-data-case-studies.git",
+    "directory": "grim-reference"
+  }
+}
