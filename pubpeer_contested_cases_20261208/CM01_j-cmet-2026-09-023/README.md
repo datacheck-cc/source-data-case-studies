@@ -7,7 +7,8 @@
 - **Source workbook scanned**: Mendeley Data updated Data S1 ([10.17632/yw6kb9n99k.1](https://doi.org/10.17632/yw6kb9n99k.1))
 - **PubPeer**: [962AD0…](https://pubpeer.com/publications/962AD0A8AF817983FEAE025BE28332)
 - **Highlighted Workbook**: [`Data_S1.DataCheck-highlighted.xlsx`](./Data_S1.DataCheck-highlighted.xlsx) (986 KB, **1251** findings / **3520** highlighted cells)
-- **Formal report**: [`local_review.html`](./local_review.html) · [`DataCheck-ultrasensitive-report.pdf`](./DataCheck-ultrasensitive-report.pdf)
+- **Formal report**: [`local_review.html`](./local_review.html)
+- **Strong evidence atlas (B0/B1)**: [`3.强证据图集_P0-P1.pdf`](./3.强证据图集_P0-P1.pdf) — 13 diagrams / 16 pages (cover + tier dividers + P0/P1 evidence figures from the analysis pipeline; not an HTML screenshot)
 - **Preset / profile**: `all_available` + `ultrasensitive_v2`
 - **Engine tip**: `f8aa8dc63` (`origin/main`)
 
