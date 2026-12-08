@@ -19,6 +19,17 @@ Automated rule-based tabular screening excerpts (`01_TopPriority_B0` and `02_Str
 
 ---
 
+## PubPeer Contested Source-Data Cases (2026-12-08 batch)
+
+Independent PubPeer-discussed workbooks screened with DataCheck `all_available + ultrasensitive_v2` (not a retraction set): [`pubpeer_contested_cases_20261208/`](./pubpeer_contested_cases_20261208/).
+
+| ID | Journal | Year | DOI | Findings | Highlighted XLSX | PDF |
+| --- | --- | ---: | --- | ---: | --- | --- |
+| [CM01](./pubpeer_contested_cases_20261208/CM01_j-cmet-2026-09-023/) | *Cell Metabolism* | 2026 | [10.1016/j.cmet.2026.09.023](https://doi.org/10.1016/j.cmet.2026.09.023) | 1251 | [`Data_S1…highlighted.xlsx`](./pubpeer_contested_cases_20261208/CM01_j-cmet-2026-09-023/Data_S1.DataCheck-highlighted.xlsx) | [`PDF`](./pubpeer_contested_cases_20261208/CM01_j-cmet-2026-09-023/DataCheck-ultrasensitive-report.pdf) |
+| [SA01](./pubpeer_contested_cases_20261208/SA01_sciadv-aeb2472/) | *Science Advances* | 2026 | [10.1126/sciadv.aeb2472](https://doi.org/10.1126/sciadv.aeb2472) | 222 | [`aeb2472_table_s5…highlighted.xlsx`](./pubpeer_contested_cases_20261208/SA01_sciadv-aeb2472/aeb2472_table_s5.DataCheck-highlighted.xlsx) | [`PDF`](./pubpeer_contested_cases_20261208/SA01_sciadv-aeb2472/DataCheck-ultrasensitive-report.pdf) |
+
+---
+
 ## Pure-BigInt GRIM Reference (`grim-reference/`)
 
 To eliminate IEEE-754 binary floating-point rounding drift in web and Node.js tools (`3.10` trailing-zero loss, `.x5` HALF_UP boundary errors), [`grim-reference/`](./grim-reference/) provides a zero-dependency ES module (`grim.mjs`) locked to **244 golden test vectors** exported directly from DataCheck's Python `Decimal` backend (`grim_grimmer.py`).

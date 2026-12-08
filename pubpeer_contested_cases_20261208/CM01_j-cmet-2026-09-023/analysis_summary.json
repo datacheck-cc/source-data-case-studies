@@ -1,0 +1,958 @@
+{
+  "ok": true,
+  "run_id": "paper1_962ad0-all_available_ultrasensitive_v2",
+  "preset_id": "all_available",
+  "profile_name": "ultrasensitive_v2",
+  "digits": 1,
+  "rule_count": 57,
+  "sheet_count": 44,
+  "table_count": 445,
+  "series_count": 5508,
+  "numeric_value_count": 24506,
+  "eligible_numeric_cells": 24410,
+  "covered_numeric_cells": 24410,
+  "prepare_s": 0.409,
+  "analysis_s": 3.306,
+  "report_s": 3.638,
+  "finding_count": 1251,
+  "highlighted_cell_count": 3520,
+  "by_rule": {
+    "cross_scope_similarity": 630,
+    "unordered_scope_pool_similarity": 113,
+    "unordered_value_overlap": 79,
+    "identical_column": 78,
+    "cross_sheet_position_identical": 72,
+    "identical_after_rounding": 67,
+    "z_score_outlier": 36,
+    "within_series_shared_fraction": 27,
+    "consecutive_fractional_digit_concentration": 26,
+    "rounded_to_half_or_int": 19,
+    "shifted_sequence": 15,
+    "within_series_numeric_fragment_reuse": 14,
+    "many_equal_pairs": 12,
+    "block_value_duplication": 11,
+    "arithmetic_progression": 9,
+    "missing_last_digits": 7,
+    "cross_scope_recurring_segment": 6,
+    "fractional_tail_similarity": 6,
+    "numeric_substring_reuse": 6,
+    "small_diff_set": 6,
+    "within_col_decimal_repetition": 4,
+    "approximate_affine_relation": 3,
+    "repeated_two_decimal_endings": 2,
+    "local_constant_difference_family": 1,
+    "within_col_value_duplication": 1,
+    "within_series_repeated_segment": 1
+  },
+  "rule_html_path": "/Users/dabaicai/开发/DataCheck/qa-deliverables-pubpeer4-20261208/paper1_962ad0/report_all_available_ultrasensitive_v2/local_review.html",
+  "highlighted_xlsx_path": "/Users/dabaicai/开发/DataCheck/qa-deliverables-pubpeer4-20261208/paper1_962ad0/report_all_available_ultrasensitive_v2/1_962ad0_CellMet2026_SourceData.DataCheck-highlighted.xlsx",
+  "findings_json_path": "",
+  "findings_top30": [
+    {
+      "index": 1,
+      "rule_id": "block_value_duplication",
+      "support_count": 23,
+      "compared_count": 23,
+      "relation": "4 distinct high-precision values recur across the table block; 125 collision pairs, conservative p<=0",
+      "series": [
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r794-856-cA-B-661d977e51c6:view-columns-7159c65d9f81",
+          "label": "RNAi(NC)",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "rule_id": "block_value_duplication",
+      "support_count": 24,
+      "compared_count": 27,
+      "relation": "3 distinct high-precision values recur across the table block; 85 collision pairs, conservative p<=0",
+      "series": [
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r794-856-cA-B-661d977e51c6:view-columns-8d3a887b30c5",
+          "label": "RNAi(mGluR8)",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "rule_id": "block_value_duplication",
+      "support_count": 19,
+      "compared_count": 24,
+      "relation": "3 distinct high-precision values recur across the table block; 65 collision pairs, conservative p<=0",
+      "series": [
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-columns-c5e685e05578",
+          "label": "RNAi(NC) Day1",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-columns-c5e685e05578",
+          "label": "RNAi(NC) Day2",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "rule_id": "block_value_duplication",
+      "support_count": 11,
+      "compared_count": 16,
+      "relation": "4 distinct high-precision values recur across the table block; 11 collision pairs, conservative p<=4.86e-54",
+      "series": [
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1083",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1088",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1114",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1084",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1085",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1087",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1089",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1091",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "Fig 6",
+          "table": "spreadsheet-region-r1083-1160-cA-D-138040c22c32:view-rows-c5e685e05578",
+          "label": "worksheet row 1096",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "rule_id": "block_value_duplication",
+      "support_count": 49,
+      "compared_count": 68,
+      "relation": "8 distinct high-precision values recur across the table block; 217 collision pairs, conservative p<=0",
+      "series": [
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-columns-f2a30835be72",
+          "label": "particles",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-columns-f2a30835be72",
+          "label": "particles #2",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-columns-f2a30835be72",
+          "label": "particles #3",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "rule_id": "block_value_duplication",
+      "support_count": 49,
+      "compared_count": 68,
+      "relation": "8 distinct high-precision values recur across the table block; 217 collision pairs, conservative p<=0",
+      "series": [
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 3",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 15",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 16",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 17",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 22",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 25",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 27",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 7",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 18",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 23",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 24",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 28",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 4",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 14",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 19",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 13",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 5",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 6",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 20",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 21",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S9",
+          "table": "spreadsheet-region-r3-28-cA-D-f2a30835be72:view-rows-f2a30835be72",
+          "label": "worksheet row 26",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "rule_id": "block_value_duplication",
+      "support_count": 44,
+      "compared_count": 178,
+      "relation": "18 distinct high-precision values recur across the table block; 35 collision pairs, conservative p<=2.99e-36",
+      "series": [
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV #5",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV #2",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV-free #4",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV #2",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV #3",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV #3",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV #4",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV-free #3",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV-free",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV #4",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV #5",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "HC-sEV-free #2",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV-free #2",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV-free #3",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV-free #4",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S11",
+          "table": "spreadsheet-region-r18-28-cB-U-ae8d7042b966:view-columns-ae8d7042b966",
+          "label": "PND-sEV-free #5",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "rule_id": "block_value_duplication",
+      "support_count": 22,
+      "compared_count": 24,
+      "relation": "3 distinct high-precision values recur across the table block; 82 collision pairs, conservative p<=0",
+      "series": [
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r3-45-cA-B-05ad216a3274:view-columns-77a932eb04f5",
+          "label": "PND-sEV",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "rule_id": "block_value_duplication",
+      "support_count": 33,
+      "compared_count": 34,
+      "relation": "8 distinct high-precision values recur across the table block; 66 collision pairs, conservative p<=0",
+      "series": [
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-columns-0d576f5a16b4",
+          "label": "PND-sEV day1",
+          "orientation": "columns"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-columns-0d576f5a16b4",
+          "label": "PND-sEV day2",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "rule_id": "block_value_duplication",
+      "support_count": 18,
+      "compared_count": 20,
+      "relation": "5 distinct high-precision values recur across the table block; 26 collision pairs, conservative p<=6.56e-127",
+      "series": [
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 190",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 192",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 194",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 198",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 199",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 195",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 200",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 201",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 193",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 197",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 205",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 210",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-4735febae05a",
+          "label": "worksheet row 208",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "rule_id": "block_value_duplication",
+      "support_count": 21,
+      "compared_count": 23,
+      "relation": "7 distinct high-precision values recur across the table block; 25 collision pairs, conservative p<=1.04e-122",
+      "series": [
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 190",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 212",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 214",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 191",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 204",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 208",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 210",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 217",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 192",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 196",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 193",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 197",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 206",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 218",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 203",
+          "orientation": "rows"
+        },
+        {
+          "sheet": "S16",
+          "table": "spreadsheet-region-r190-219-cA-D-60b6471a3c0d:view-rows-0d576f5a16b4",
+          "label": "worksheet row 219",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "rule_id": "within_series_shared_fraction",
+      "support_count": 6,
+      "compared_count": 24,
+      "relation": "3 shared fractional-tail group(s) inside one series: 556, 667, 889",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r12-35-cA-D-16535b1e885e:view-columns-6e05e812796f",
+          "label": "HC→CUMS",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "rule_id": "repeated_two_decimal_endings",
+      "support_count": 6,
+      "compared_count": 6,
+      "relation": "6/6 values fall into 3 repeated last-3-decimal endings: .667, .556, .889",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r12-35-cA-D-16535b1e885e:view-columns-6e05e812796f",
+          "label": "HC→CUMS",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "rule_id": "within_series_shared_fraction",
+      "support_count": 10,
+      "compared_count": 22,
+      "relation": "5 shared fractional-tail group(s) inside one series: 61111, 72222, 778, 889, 94444",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r12-35-cA-D-16535b1e885e:view-columns-2446440cfd5b",
+          "label": "CUMS→HC",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "rule_id": "repeated_two_decimal_endings",
+      "support_count": 4,
+      "compared_count": 5,
+      "relation": "4/5 values fall into 2 repeated last-3-decimal endings: .778, .889",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r12-35-cA-D-16535b1e885e:view-columns-2446440cfd5b",
+          "label": "CUMS→HC",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "rule_id": "identical_after_rounding",
+      "support_count": 6,
+      "compared_count": 11,
+      "relation": "6 values round to 0.5 at 1 decimal but keep 4 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r113-123-cA-B-fa810f4f8ed0:view-columns-80aa00bad054",
+          "label": "CUMS→HC",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "rule_id": "arithmetic_progression",
+      "support_count": 21,
+      "compared_count": 21,
+      "relation": "series is an arithmetic progression, step=10",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r89-109-cA-G-f537fffd8a4b:view-columns-f537fffd8a4b",
+          "label": "µm",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "rule_id": "missing_last_digits",
+      "support_count": 10,
+      "compared_count": 21,
+      "relation": "terminal digits missing 4 values: 4, 6, 7, 8",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r89-109-cA-G-f537fffd8a4b:view-columns-f537fffd8a4b",
+          "label": "Mean",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "rule_id": "identical_after_rounding",
+      "support_count": 13,
+      "compared_count": 19,
+      "relation": "13 values round to 0.2 at 1 decimal but keep 6 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r89-109-cA-G-f537fffd8a4b:view-columns-f537fffd8a4b",
+          "label": "SEM",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "rule_id": "identical_after_rounding",
+      "support_count": 15,
+      "compared_count": 18,
+      "relation": "15 values round to 0.2 at 1 decimal but keep 6 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r89-109-cA-G-f537fffd8a4b:view-columns-f537fffd8a4b",
+          "label": "SEM",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "rule_id": "identical_after_rounding",
+      "support_count": 6,
+      "compared_count": 28,
+      "relation": "6 values round to 0.9 at 1 decimal but keep 6 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r39-43-cB-AC-6726eb7728ce:view-rows-6726eb7728ce",
+          "label": "Hippo",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "rule_id": "identical_after_rounding",
+      "support_count": 7,
+      "compared_count": 28,
+      "relation": "7 values round to 0.9 at 1 decimal but keep 5 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r39-43-cB-AC-6726eb7728ce:view-rows-6726eb7728ce",
+          "label": "mPFC",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "rule_id": "identical_after_rounding",
+      "support_count": 7,
+      "compared_count": 27,
+      "relation": "7 values round to 0.9 at 1 decimal but keep 5 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r39-43-cB-AC-6726eb7728ce:view-rows-6726eb7728ce",
+          "label": "Amygdala",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "rule_id": "identical_after_rounding",
+      "support_count": 6,
+      "compared_count": 28,
+      "relation": "6 values round to 0.9 at 1 decimal but keep 5 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r39-43-cB-AC-6726eb7728ce:view-rows-6726eb7728ce",
+          "label": "LHb",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "rule_id": "identical_after_rounding",
+      "support_count": 7,
+      "compared_count": 28,
+      "relation": "7 values round to 1.0 at 1 decimal but keep 6 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 1",
+          "table": "spreadsheet-region-r39-43-cB-AC-6726eb7728ce:view-rows-6726eb7728ce",
+          "label": "Thalamus",
+          "orientation": "rows"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "rule_id": "identical_after_rounding",
+      "support_count": 8,
+      "compared_count": 40,
+      "relation": "8 values round to 0.6 at 1 decimal but keep 8 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 2",
+          "table": "spreadsheet-region-r3-42-cD-U-526a1cefe2f7:view-columns-526a1cefe2f7",
+          "label": "miR-29c-5p",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "rule_id": "z_score_outlier",
+      "support_count": 1,
+      "compared_count": 40,
+      "relation": "1/40 values exceed familywise |Z| threshold 3.227 (alpha=0.05)",
+      "series": [
+        {
+          "sheet": "Fig 2",
+          "table": "spreadsheet-region-r3-42-cD-U-526a1cefe2f7:view-columns-526a1cefe2f7",
+          "label": "miR-29c-5p",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "rule_id": "identical_after_rounding",
+      "support_count": 6,
+      "compared_count": 39,
+      "relation": "6 values round to 2.1 at 1 decimal but keep 4 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 2",
+          "table": "spreadsheet-region-r3-42-cD-U-526a1cefe2f7:view-columns-526a1cefe2f7",
+          "label": "miR-22-5p",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "rule_id": "identical_after_rounding",
+      "support_count": 9,
+      "compared_count": 40,
+      "relation": "9 values round to 0.4 at 1 decimal but keep 5 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 2",
+          "table": "spreadsheet-region-r3-42-cD-U-526a1cefe2f7:view-columns-526a1cefe2f7",
+          "label": "miR-200c-5p",
+          "orientation": "columns"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "rule_id": "identical_after_rounding",
+      "support_count": 7,
+      "compared_count": 40,
+      "relation": "7 values round to 0.1 at 1 decimal but keep 6 distinct exact values",
+      "series": [
+        {
+          "sheet": "Fig 2",
+          "table": "spreadsheet-region-r3-42-cD-U-526a1cefe2f7:view-columns-526a1cefe2f7",
+          "label": "miR-361-3p",
+          "orientation": "columns"
+        }
+      ]
+    }
+  ]
+}
