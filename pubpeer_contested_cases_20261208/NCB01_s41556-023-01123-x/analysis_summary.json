@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "run_id": "paper4_977d54-moesm22-all_available_ultrasensitive_v2",
+  "preset_id": "all_available",
+  "profile_name": "ultrasensitive_v2",
+  "digits": 1,
+  "rule_count": 57,
+  "sheet_count": 2,
+  "table_count": 2,
+  "series_count": 64,
+  "numeric_value_count": 1920,
+  "eligible_numeric_cells": 1920,
+  "covered_numeric_cells": 1920,
+  "prepare_s": 0.024,
+  "analysis_s": 0.215,
+  "report_s": 0.859,
+  "finding_count": 78,
+  "highlighted_cell_count": 666,
+  "by_rule": {
+    "identical_after_rounding": 63,
+    "consecutive_fractional_digit_concentration": 4,
+    "repeated_two_decimal_endings": 4,
+    "within_col_value_duplication": 4,
+    "block_value_duplication": 1,
+    "unordered_value_overlap": 1,
+    "z_score_outlier": 1
+  },
+  "rule_html_path": "/Users/dabaicai/开发/DataCheck/qa-deliverables-pubpeer4-20261208/paper4_977d54/report_moesm22_ultrasensitive_v2/local_review.html",
+  "highlighted_xlsx_path": "/Users/dabaicai/开发/DataCheck/qa-deliverables-pubpeer4-20261208/paper4_977d54/report_moesm22_ultrasensitive_v2/41556_2023_1123_MOESM22_ESM.DataCheck-highlighted.xlsx",
+  "findings_json_path": ""
+}
