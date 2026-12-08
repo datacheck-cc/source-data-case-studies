@@ -6,7 +6,6 @@
 - **Source workbook scanned**: `aeb2472_table_s5.xlsx` (from publisher supplementary ZIP `sciadv.aeb2472_tables_s1_to_s5.zip`)
 - **PubPeer**: [83719B…](https://pubpeer.com/publications/83719BADE25D09CAF1D3407A663D9C)
 - **Highlighted Workbook**: [`aeb2472_table_s5.DataCheck-highlighted.xlsx`](./aeb2472_table_s5.DataCheck-highlighted.xlsx) (944 KB, **222** findings / **820** highlighted cells)
-- **Formal report**: [`local_review.html`](./local_review.html)
 - **Strong evidence atlas (B0/B1)**: [`3.强证据图集_P0-P1.pdf`](./3.强证据图集_P0-P1.pdf) — 25 diagrams / 28 pages (cover + tier dividers + P0/P1 evidence figures from the analysis pipeline; not an HTML screenshot)
 - **Preset / profile**: `all_available` + `ultrasensitive_v2`
 - **Engine tip**: `f8aa8dc63` (`origin/main`)

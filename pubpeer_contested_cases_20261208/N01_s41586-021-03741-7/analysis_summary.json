@@ -1,0 +1,374 @@
+{
+  "ok": true,
+  "run_id": "paper3_1f0de5-all_available_ultrasensitive_v2",
+  "preset_id": "all_available",
+  "profile_name": "ultrasensitive_v2",
+  "digits": 1,
+  "rule_count": 57,
+  "sheet_count": 202,
+  "table_count": 398,
+  "series_count": 63853,
+  "numeric_value_count": 657508,
+  "eligible_numeric_cells": 657508,
+  "covered_numeric_cells": 657508,
+  "prepare_s": 14.304,
+  "analysis_s": 1785.135,
+  "report_s": 322.56,
+  "finding_count": 41433,
+  "highlighted_cell_count": 286842,
+  "by_rule": {
+    "cross_scope_similarity": 23684,
+    "approximate_affine_relation": 5943,
+    "shifted_sequence": 5701,
+    "unordered_value_overlap": 1063,
+    "within_series_shared_fraction": 1042,
+    "cross_scope_decimal_tail_reuse": 1031,
+    "numeric_substring_reuse": 671,
+    "fractional_tail_similarity": 648,
+    "within_series_numeric_fragment_reuse": 330,
+    "cross_sheet_position_identical": 283,
+    "z_score_outlier": 268,
+    "consecutive_fractional_digit_concentration": 212,
+    "identical_column": 167,
+    "identical_after_rounding": 136,
+    "unordered_scope_pool_similarity": 60,
+    "within_col_value_duplication": 60,
+    "many_equal_pairs": 41,
+    "within_col_decimal_repetition": 39,
+    "block_value_duplication": 24,
+    "within_series_dispersed_repeats": 8,
+    "benford_first_digit_distribution": 6,
+    "small_diff_set": 5,
+    "within_series_repeated_segment": 5,
+    "last_digit_chi_square": 3,
+    "cross_orientation_pool_similarity": 2,
+    "repeated_two_decimal_endings": 1
+  },
+  "highlighted_xlsx_path": "/Users/dabaicai/开发/DataCheck/qa-deliverables-pubpeer4-20261208/paper3_1f0de5/report_all_available_ultrasensitive_v2/3_1f0de5_Nature2021_SourceData_Merged.DataCheck-highlighted.xlsx",
+  "findings_json_path": "",
+  "rule_html_path": "",
+  "findings_top30": [
+    {
+      "index": 41404,
+      "rule_id": "unordered_scope_pool_similarity",
+      "support_count": 10460,
+      "compared_count": 18891,
+      "relation": "unordered exact-value overlap across table pools inside one document; 2 near-contiguous repeated block(s), 23832 block anchor(s)",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 41426,
+      "rule_id": "unordered_scope_pool_similarity",
+      "support_count": 10459,
+      "compared_count": 18890,
+      "relation": "unordered exact-value overlap across table pools inside one document; 252 near-contiguous repeated block(s), 1109 block anchor(s)",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 6,
+      "rule_id": "block_value_duplication",
+      "support_count": 9467,
+      "compared_count": 11861,
+      "relation": "2368 distinct high-precision values recur across the table block; 24111 collision pairs, conservative p<=0",
+      "sheets": [
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 41376,
+      "rule_id": "unordered_scope_pool_similarity",
+      "support_count": 8739,
+      "compared_count": 18950,
+      "relation": "unordered repeated numeric pool inside one table; 26 near-contiguous repeated block(s), 115 block anchor(s)",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 41373,
+      "rule_id": "unordered_scope_pool_similarity",
+      "support_count": 8678,
+      "compared_count": 18890,
+      "relation": "unordered repeated numeric pool inside one table; 25 near-contiguous repeated block(s), 100 block anchor(s)",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 8,
+      "rule_id": "block_value_duplication",
+      "support_count": 7605,
+      "compared_count": 10048,
+      "relation": "2319 distinct high-precision values recur across the table block; 11941 collision pairs, conservative p<=0",
+      "sheets": [
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2146,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "5960/5960 informative same-position values are identical across tables; distinct informative values=1347",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 2166,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "5960/5960 informative same-position values are identical across tables; distinct informative values=1332",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 2474,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "5960/5960 informative same-position values are identical across tables; distinct informative values=2873",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 2145,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 2165,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 2184,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 2209,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2228,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2246,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2473,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 3274,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 3286,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 3296,
+      "rule_id": "identical_column",
+      "support_count": 5960,
+      "compared_count": 5960,
+      "relation": "B = A",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2185,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5959,
+      "compared_count": 5960,
+      "relation": "5959/5960 informative same-position values are identical across tables; distinct informative values=1207",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 3275,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5959,
+      "compared_count": 5960,
+      "relation": "5959/5960 informative same-position values are identical across tables; distinct informative values=1483",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2229,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5958,
+      "compared_count": 5960,
+      "relation": "5958/5960 informative same-position values are identical across tables; distinct informative values=1469",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2210,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5957,
+      "compared_count": 5960,
+      "relation": "5957/5960 informative same-position values are identical across tables; distinct informative values=1463",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 2247,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5956,
+      "compared_count": 5960,
+      "relation": "5956/5960 informative same-position values are identical across tables; distinct informative values=1482",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 3287,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5956,
+      "compared_count": 5960,
+      "relation": "5956/5960 informative same-position values are identical across tables; distinct informative values=1451",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 3297,
+      "rule_id": "cross_sheet_position_identical",
+      "support_count": 5956,
+      "compared_count": 5960,
+      "relation": "5956/5960 informative same-position values are identical across tables; distinct informative values=943",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM",
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 261,
+      "rule_id": "within_series_shared_fraction",
+      "support_count": 5748,
+      "compared_count": 5960,
+      "relation": "890 shared fractional-tail group(s) inside one series: 398, 669, 794, 194, 009",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 55,
+      "rule_id": "within_series_shared_fraction",
+      "support_count": 5744,
+      "compared_count": 5960,
+      "relation": "892 shared fractional-tail group(s) inside one series: 074, 295, 529, 577, 783",
+      "sheets": [
+        "M4_SNU449_ref-t0_exp-ut_thBaseM"
+      ]
+    },
+    {
+      "index": 7,
+      "rule_id": "block_value_duplication",
+      "support_count": 5647,
+      "compared_count": 5765,
+      "relation": "318 distinct high-precision values recur across the table block; 441724 collision pairs, conservative p<=0",
+      "sheets": [
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    },
+    {
+      "index": 521,
+      "rule_id": "within_col_value_duplication",
+      "support_count": 5641,
+      "compared_count": 5766,
+      "relation": "value 0.947432262 repeats 557/5766 times; value 0.986591017 repeats 432/5766 times; value 0.994527234 repeats 260/5766 times; value 0.93248 repeats 228/5766 times; value 0.950244544 repeats 223/5766 times; value 0.922945901 repeats 217/5766",
+      "sheets": [
+        "M4_SNU449_ref-ut_exp-tr_thBaseM"
+      ]
+    }
+  ]
+}
