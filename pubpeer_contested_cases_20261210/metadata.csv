@@ -1,2 +1,3 @@
 case_id,journal,doi,pub_prefix,pubpeer_url,non_media_mb,findings,highlighted,b0_b1_diagrams,report_html
 DC01_9F78F8_s41590-025-02100-2,Nature Immunology,10.1038/s41590-025-02100-2,9F78F8,https://pubpeer.com/publications/9F78F8A06B9FCE1A15616F42C8BFF5,0.092,810,2107,68,/Users/dabaicai/开发/BioMedWatcher/pubpeer_9f78f8_single/public_wechat_base64.html
+DC02_C950A3_s42003-023-05187-1,Communications Biology,10.1038/s42003-023-05187-1,C950A3,https://pubpeer.com/publications/C950A393F6F1AA407DBD23B805C358,0.137,17506,5054,96,/Users/dabaicai/开发/BioMedWatcher/pubpeer_c950a3_single/public_wechat_base64.html
