@@ -1,0 +1,3 @@
+case_id,journal,doi,pub_prefix,pubpeer_url,non_media_mb,findings,highlighted,b0_b1_diagrams,report_html
+DC01_2D2E0B_s41586-021-04127-5,Nature,10.1038/s41586-021-04127-5,2D2E0B,https://pubpeer.com/publications/2D2E0BA610953E5BEC9152F1750451,0.489,31771,26422,103,/Users/dabaicai/开发/BioMedWatcher/pubpeer_2d2e0b_single/public_wechat_base64.html
+DC02_573A49_s41564-024-01902-8,Nature Microbiology,10.1038/s41564-024-01902-8,573A49,https://pubpeer.com/publications/573A496AC84AFE34EEA80FBA041BCF,0.098,1050,2665,129,/Users/dabaicai/开发/BioMedWatcher/pubpeer_573a49_single/public_wechat_base64.html
