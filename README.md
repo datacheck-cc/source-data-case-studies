@@ -13,9 +13,11 @@ Automated rule-based tabular screening excerpts (`01_TopPriority_B0` and `02_Str
 
 - **[科研原始数据投稿前浏览器本地预检工具（Source Data Precheck）](https://datacheck.cc/tools/source-data-precheck)** · **[Browser-Local Excel & CSV Source Data Precheck Tool](https://datacheck.cc/en/tools/source-data-precheck)** (fully browser-local ZIP/XML/CSV inventory, zero file upload, zero IEEE-754 float conversion)
 - **[纯 BigInt 精确小数 GRIM 均值一致性在线计算器](https://datacheck.cc/tools/grim-test)** · **[Exact-Decimal Pure-BigInt GRIM & GRIMMER Consistency Calculator](https://datacheck.cc/en/tools/grim-test)**
+- **[科研数据证据画布（Evidence Canvas）](https://datacheck.cc/evidence-canvas)** · **[Interactive Source Data Evidence Canvas](https://datacheck.cc/en/evidence-canvas)** · **[免费预检工具与规则总览](https://datacheck.cc/tools)** · **[Tools & Rules Hub](https://datacheck.cc/en/tools)**
 - **[Nature 系列公开原始数据核查案例与异常图谱](https://datacheck.cc/source-data-case-studies)** · **[Public Retracted Nature Portfolio Source Data Case Studies](https://datacheck.cc/en/source-data-case-studies)**
-- **[58 条确定性科研数据核查规则完整说明](https://datacheck.cc/rules)** · **[58-Rule Deterministic Source Data Verification Catalog](https://datacheck.cc/en/rules)**
-- **Discipline Guides**: [Journal Source Data Check & Submission Workflow](https://datacheck.cc/en/journal-source-data-check) · [ELISA & qPCR Source Data Verification Guide](https://datacheck.cc/en/elisa-qpcr-data-check) · [Clinical Baseline Table 1 Data Integrity Check](https://datacheck.cc/en/clinical-table-1-check)
+- **[科研数据检查完整指南（DataCheck Guide）](https://datacheck.cc/data-check-guide)** · **[Complete Research Data Verification Guide](https://datacheck.cc/en/data-check-guide)** · **[58 条确定性核查规则](https://datacheck.cc/rules)** · **[58-Rule Catalog](https://datacheck.cc/en/rules)**
+- **Discipline Guides**: [Journal Source Data Check](https://datacheck.cc/en/journal-source-data-check) · [ELISA & qPCR Check](https://datacheck.cc/en/elisa-qpcr-data-check) · [Clinical Table 1 Check](https://datacheck.cc/en/clinical-table-1-check) · [Formula & Derivation Check](https://datacheck.cc/en/formula-derivation-data-check) · [Chemistry & Materials Data Check](https://datacheck.cc/en/chemistry-materials-data-check)
+- **中文专题指南**: [论文数据异常复核](https://datacheck.cc/research-integrity-data-check) · [临床 Table 1 核查](https://datacheck.cc/clinical-table-1-check) · [公式与派生异常核查](https://datacheck.cc/formula-derivation-data-check) · [化学与材料原始数据核查](https://datacheck.cc/chemistry-materials-data-check)
 
 ---
 
