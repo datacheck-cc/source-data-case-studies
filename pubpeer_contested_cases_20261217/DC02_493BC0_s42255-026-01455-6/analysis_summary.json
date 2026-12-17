@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "prefix": "493BC0",
+  "case_id": "DC02_493BC0_s42255-026-01455-6",
+  "run_id": "DC02_493BC0_s42255-026-01455-6-ultrasensitive",
+  "preset_id": "all_available",
+  "profile_name": "expanded",
+  "digits": 2,
+  "comparison_directions": [
+    "row-row",
+    "column-column"
+  ],
+  "engine_commit": "d3bf54269",
+  "rule_count": 28,
+  "active_rules_triggered": "15 / 28",
+  "raw_sheet_count": 15,
+  "sheet_count": 30,
+  "table_count": 306,
+  "series_count": 1689,
+  "numeric_value_count": 10126,
+  "finding_count": 2167,
+  "highlighted_cell_count": 2918,
+  "cross_sheet_finding_count": 1494,
+  "by_rule": {
+    "unordered_pool_reuse": 762,
+    "paired_value_copy": 514,
+    "unordered_value_overlap": 385,
+    "noise_perturbation_relation": 164,
+    "within_series_digit_reuse": 136,
+    "within_series_value_repeat": 114,
+    "local_ratio_relation": 41,
+    "shifted_sequence": 17,
+    "pair_linear_relation": 16,
+    "within_series_decimal_ending": 5,
+    "paired_digit_reuse": 4,
+    "local_difference_relation": 3,
+    "within_series_progression": 3,
+    "cross_scope_recurring_segment": 2,
+    "cross_scope_decimal_tail_reuse": 1
+  },
+  "rule_html_path": "local_review.html",
+  "highlighted_xlsx_path": "493BC0_SourceData_Merged.DataCheck-highlighted.xlsx",
+  "atlas_meta": {
+    "ok": true,
+    "status": "ok",
+    "out": "3.强证据图集_P0-P1.pdf",
+    "bytes": 96163941,
+    "count": 208,
+    "pageCount": 614,
+    "totalMatched": 208,
+    "p0Count": 29,
+    "p1Count": 179,
+    "truncated": false
+  },
+  "formula_count": 0,
+  "non_media_mb": 0.052,
+  "source_filename": "493BC0_SourceData_Merged.xlsx",
+  "manifest_raw": {
+    "entry_file": "local_review.html",
+    "files": [
+      {
+        "byte_size": 1062789,
+        "file_name": "493BC0_SourceData_Merged.DataCheck-highlighted.xlsx",
+        "kind": "highlighted_xlsx",
+        "part_count": 1,
+        "part_index": 1,
+        "role": "artifact",
+        "sha256": "b0cc633a0b86f6430b8320dd16e622ff2fadfe1bbda7fb5ee53eebbcb6b4d85c"
+      },
+      {
+        "byte_size": 2179223,
+        "file_name": "local_review.html",
+        "kind": "rule_html",
+        "part_count": 1,
+        "part_index": 1,
+        "role": "artifact",
+        "sha256": "4b445276aee4e6cc6224fb6144bbaf886fd4a39fed4f8133d7943fd78938b21a"
+      }
+    ],
+    "formal_html_template": "datacheck-complete-rule-report-20261110",
+    "report_language": "zh",
+    "report_render_version": 2,
+    "run_id": "DC02_493BC0_s42255-026-01455-6-ultrasensitive",
+    "schema_version": "data-selfcheck-report-delivery.v1",
+    "xlsx_security_version": 1
+  },
+  "detect_raw": {
+    "schema": "data-selfcheck-input-detectability.v1",
+    "status": "sufficient",
+    "meets_conditions": true,
+    "warning_only": true,
+    "reasons": [],
+    "metrics": {
+      "total_numeric_points": 10126,
+      "table_count": 306,
+      "series_count": 1689,
+      "max_series_length": 21,
+      "pair_count": 1425516,
+      "avg_series_length": 6.0,
+      "avg_points_per_table": 33.09
+    },
+    "thresholds": {
+      "min_numeric_points": 20,
+      "min_max_series_length": 4,
+      "min_comparable_pairs": 1,
+      "min_avg_series_length_when_fragmented": 3.0,
+      "fragmented_table_count_floor": 4,
+      "fragmented_max_series_length_ceiling": 10
+    }
+  }
+}
