@@ -1,0 +1,20 @@
+id,journal,pub_year,orig_sheets,non_empty_cells,numeric_cells,est_csv_tokens,dc_retained_findings,dc_cross_sheet_findings,dc_highlighted_cells,dc_hit_rule_sheets,b1_pandas_row_duplicated,b2_exact_column_matches,b2_cross_sheet_exact_columns,b3_unfiltered_shared_col_pairs,b3_exceeded_naive_quadratic_cap
+N01,Nature Microbiology,2025,1,712,563,2527,43,0,136,6,0,0,0,6,False
+N02,Nature Chemical Biology,2025,1,377,288,596,8,0,18,4,0,0,0,7,False
+N03,Nature Biomedical Engineering,2026,11,4547,4309,8142,184,104,1133,16,0,0,0,626,False
+N04,Nature,2024,1,4961,4258,22244,890,0,2017,12,0,0,0,367,False
+N05,Nature Cancer,2024,6,3339,2558,10698,101,3,1752,17,0,1,0,8,False
+N06,Nature Cell Biology,2024,1,918,820,2417,9,0,65,3,0,0,0,1,False
+N07,Nature Cell Biology,2020,1,659,438,6101,21,0,131,7,70,0,0,20,False
+N08,Nature Metabolism,2022,1,668,582,1190,9,0,42,7,0,0,0,36,False
+N09,Nature,2023,7,728,685,1916,3,0,18,3,0,0,0,1,False
+N10,Nature,2020,4,5608,5326,26302,267,0,2218,19,0,4,0,46,False
+N11,Nature,2018,6,372,297,787,7,0,67,3,0,1,0,2,False
+N12,Nature Neuroscience,2020,4,255,226,304,0,0,0,0,29,0,0,1,False
+N13,Nature Communications,2026,23,109524,105593,148349,6774,4161,9946,19,1,14,1,,True
+N14,Nature Communications,2023,13,4187,2613,8766,101,29,274,12,0,0,0,76,False
+N15,Nature Communications,2022,61,4964,3394,13546,236,42,993,16,0,1,1,49,False
+N16,Nature Communications,2022,23,5087,3319,9432,37,4,192,8,5,0,0,167,False
+N17,Nature Communications,2023,87,7053,6247,16991,289,183,1996,18,181,46,9,2906,False
+N19,Nature Communications,2026,18,13481,8168,52023,236,42,1877,16,0,6,4,41,False
+N20,Nature Communications,2020,17,6599,4676,20593,500,185,1407,13,7,27,3,333,False
