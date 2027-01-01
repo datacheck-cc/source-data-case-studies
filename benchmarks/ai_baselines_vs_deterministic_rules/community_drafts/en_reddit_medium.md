@@ -59,5 +59,6 @@ python3 benchmarks/ai_baselines_vs_deterministic_rules/run_benchmark.py
 ```
 
 - Full benchmark report & CSV/JSON outputs: `https://github.com/datacheck-cc/source-data-case-studies/tree/main/benchmarks/ai_baselines_vs_deterministic_rules`
-- Deep-dive guide (7 structural problems of AI spreadsheet auditing): `https://datacheck.cc/en/deterministic-vs-ai-data-check`
-- Free browser-local Source Data Precheck & Pure-BigInt GRIM tools: `https://datacheck.cc/en/tools`
+- Deep-dive guide (7 structural problems of AI spreadsheet auditing): `https://datacheck.cc/en/deterministic-vs-ai-data-check?src=reddit`
+- Free browser-local Source Data Precheck & Pure-BigInt GRIM tools: `https://datacheck.cc/en/tools?src=reddit`
+- Thesis & Dissertation Pre-Submission Source Data Checklist: `https://datacheck.cc/en/thesis-source-data-check?src=reddit`

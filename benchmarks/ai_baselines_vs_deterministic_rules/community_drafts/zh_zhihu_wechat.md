@@ -60,8 +60,8 @@
 
 这并不是要排斥 AI，而是把**确定性计算**和**语义辅助**放回各自最擅长的位置：
 
-1. **第一步（本地零上传预检）**：先用浏览器本地免费的 [Source Data 结构体检器](https://datacheck.cc/tools/source-data-precheck) 查隐藏行列/公式/图片体积，用 [Pure-BigInt GRIM 计算器](https://datacheck.cc/tools/grim-test) 验算离散均值。
-2. **第二步（34 条确定性规则全表穷举）**：用 [DataCheck CC](https://datacheck.cc)（0 积分账户登录后即可免费先扫单份标准表风险摘要，高校邮箱每年另赠 1 积分）对整本多 Sheet 原表执行零大模型调用的确定性扫描，直接拿到**逐格坐标溯源的高亮原表 XLSX、交互式证据画布与离线 HTML/PDF 报告**。
+1. **第一步（本地零上传预检）**：先用浏览器本地免费的 [Source Data 结构体检器](https://datacheck.cc/tools/source-data-precheck?src=zhihu) 查隐藏行列/公式/图片体积，用 [Pure-BigInt GRIM 计算器](https://datacheck.cc/tools/grim-test?src=zhihu) 验算离散均值。
+2. **第二步（34 条确定性规则全表穷举）**：用 [DataCheck CC](https://datacheck.cc/?src=zhihu)（0 积分账户登录后即可免费先扫单份标准表风险摘要，高校邮箱每年另赠 1 积分）对整本多 Sheet 原表执行零大模型调用的确定性扫描，直接拿到**逐格坐标溯源的高亮原表 XLSX、交互式证据画布与离线 HTML/PDF 报告**。
 3. **第三步（人工核验 + 可选脱敏 AI 辅助）**：先对照实验原始记录确认每一处线索的真实成因；若需辅助解读或起草回复信，再在脱敏边界内（如 L1 仅结构坐标、L2 最多 5 组匹配原文，不转发未发表原表）按需使用 AI。
 
 ---
@@ -77,7 +77,8 @@ python3 benchmarks/ai_baselines_vs_deterministic_rules/run_benchmark.py
 ```
 
 - 开源基准目录：`https://github.com/datacheck-cc/source-data-case-studies/tree/main/benchmarks/ai_baselines_vs_deterministic_rules`
-- 完整方法论与 7 大问题拆解：`https://datacheck.cc/deterministic-vs-ai-data-check`
-- 34 条正交确定性规则（91 模式）目录：`https://datacheck.cc/rules`
+- 完整方法论与 7 大问题拆解：`https://datacheck.cc/deterministic-vs-ai-data-check?src=zhihu`（发公众号请改为 `?src=wechat`）
+- 硕博送审/盲审前源数据自查清单：`https://datacheck.cc/thesis-source-data-check?src=zhihu`（发公众号请改为 `?src=wechat`）
+- 34 条正交确定性规则（91 模式）目录：`https://datacheck.cc/rules?src=zhihu`
 
 *(注：任何自动化规则提示均属于可复核的数值线索，不构成错误或学术不端定性，最终结论须结合原始仪器文件与实验记录由人工裁决。)*

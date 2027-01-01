@@ -1,19 +1,19 @@
 # Reproducible Benchmark: Ad-Hoc AI / Python Scripts vs. Deterministic Rules on 19 Retracted *Nature*-Portfolio Source Data Workbooks
 
 [![Reproducible](https://img.shields.io/badge/Dependencies-Python%203%20stdlib%20only-brightgreen)](#how-to-reproduce-in-2-seconds)
-[![DataCheck CC](https://img.shields.io/badge/Methodology-34%20Deterministic%20Rules%20%2891%20Modes%29-0f3d2e)](https://datacheck.cc/en/deterministic-vs-ai-data-check)
+[![DataCheck CC](https://img.shields.io/badge/Methodology-34%20Deterministic%20Rules%20%2891%20Modes%29-0f3d2e)](https://datacheck.cc/en/deterministic-vs-ai-data-check?src=github)
 [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24524868-blue)](https://doi.org/10.5281/zenodo.24524868)
 
 > **TL;DR — Why general-purpose AI chat and ad-hoc LLM-generated Python scripts silently miss real Source Data anomalies:**
 > Across **19 exported retracted *Nature*-portfolio Source Data workbooks** (`nature20_retracted_cases/`, 18 positive workbooks + 1 zero-finding control `N12`), a standard `df.duplicated()` row-check script (**Baseline 1**) returns **0 findings on 13 / 18 (72.2%)** positive retracted workbooks while raising **29 false-positive rows** on clean control `N12`. A cross-sheet exact column matcher (**Baseline 2**) returns **0 cross-sheet hits on 13 / 18 (72.2%)** positive workbooks. Both catch **0 / 6** canonical transformed anomalies (decimal-tail reuse, constant offsets, cyclic cross-sheet shifts, shifted cross-genotype blocks, local constant differences, and numeric fragment reuse), whereas **DataCheck CC's 34 deterministic orthogonal rules (91 modes)** catch **6 / 6** with exact `Sheet!Cell` provenance. Relaxing an ad-hoc script into an unfiltered shared-value scan (**Baseline 3**) explodes into **2,906 alerts on `N17`** (10.1× DataCheck's deduplicated 289 findings) and hits quadratic timeouts on `N13` (105,593 numeric cells; ~148K tokens).
 
-*中文导读：本基准完全开源、零第三方依赖（仅需 Python 3 标准库），直接读取本仓库 `nature20_retracted_cases/` 下的 19 份公开撤稿 Nature 系列论文原表，实测对比“典型 AI 临时生成的 3 类 Python 核查脚本 + 大模型上下文 Token 规模”与“DataCheck CC 确定性规则引擎”的检出率、漏检盲区与误报膨胀。详见官网完整指南：[用 AI 检查论文原始数据靠谱吗？7 大问题与规则对比](https://datacheck.cc/deterministic-vs-ai-data-check)。*
+*中文导读：本基准完全开源、零第三方依赖（仅需 Python 3 标准库），直接读取本仓库 `nature20_retracted_cases/` 下的 19 份公开撤稿 Nature 系列论文原表，实测对比“典型 AI 临时生成的 3 类 Python 核查脚本 + 大模型上下文 Token 规模”与“DataCheck CC 确定性规则引擎”的检出率、漏检盲区与误报膨胀。详见官网完整指南：[用 AI 检查论文原始数据靠谱吗？7 大问题与规则对比](https://datacheck.cc/deterministic-vs-ai-data-check?src=github)。*
 
 ---
 
 ## Methodology & Neutrality Boundary
 
-- **No vendor rankings**: Consistent with [DataCheck CC's methodology boundary](https://datacheck.cc/en/deterministic-vs-ai-data-check), this benchmark does **not** grade or rank proprietary commercial AI chat brands. Instead, it measures **objective, deterministic properties** that anyone can reproduce offline:
+- **No vendor rankings**: Consistent with [DataCheck CC's methodology boundary](https://datacheck.cc/en/deterministic-vs-ai-data-check?src=github), this benchmark does **not** grade or rank proprietary commercial AI chat brands. Instead, it measures **objective, deterministic properties** that anyone can reproduce offline:
   1. **Raw workbook scale & token footprint** (sheet count, numeric cell count, raw CSV token estimate `chars / 4`) explaining why multi-sheet Source Data forces context truncation or chunking in chat workflows.
   2. **Three canonical ad-hoc AI/Code-Interpreter Python script baselines** executed directly on the original journal worksheets inside `nature20_retracted_cases/` (excluding DataCheck's appended `Report Overview` and `Hit NN ...` tabs):
      - **Baseline 1 (`B1`, `df.duplicated()` per sheet)**: Exact duplicate numeric rows within each worksheet—the most common snippet generated when prompting an LLM to *"check my Excel file for duplicate data"*.
@@ -98,7 +98,7 @@ Generated directly by [`run_benchmark.py`](./run_benchmark.py) (also saved in [`
 
 This benchmark does **not** argue that AI has no role in research—it shows where the trust boundary belongs:
 
-1. **Step 1 — Deterministic Scan First (Zero LLM Calls)**: Run browser-local [Source Data Structure Precheck](https://datacheck.cc/en/tools/source-data-precheck) and [Pure-BigInt GRIM Calculator](https://datacheck.cc/en/tools/grim-test), then run DataCheck CC's **34 orthogonal deterministic rules (91 modes)** across the full multi-sheet workbook to obtain reproducible, zero-hallucination `Sheet!Cell` coordinates and highlighted XLSX / HTML / PDF reports.
+1. **Step 1 — Deterministic Scan First (Zero LLM Calls)**: Run browser-local [Source Data Structure Precheck](https://datacheck.cc/en/tools/source-data-precheck?src=github) and [Pure-BigInt GRIM Calculator](https://datacheck.cc/en/tools/grim-test?src=github), then run DataCheck CC's **34 orthogonal deterministic rules (91 modes)** across the full multi-sheet workbook to obtain reproducible, zero-hallucination `Sheet!Cell` coordinates and highlighted XLSX / HTML / PDF reports.
 2. **Step 2 — Human Verification Against Raw Lab Records**: Confirm whether flagged patterns stem from legitimate shared controls, instrument precision limits, or copy/paste mistakes.
 3. **Step 3 — Optional Masked AI Review (L1 / L2 Only)**: Only after coordinates are locked, optionally enable DataCheck CC's opt-in masked review (`L1`: structure & coordinates only; `L2`: up to 5 matched cell pairs, never forwarding the raw unpublished workbook) or use AI to draft rebuttal/methods wording.
 
@@ -116,7 +116,8 @@ No `pip install` or API keys required. Outputs deterministic [`results.json`](./
 
 ## Related Resources
 
-- [Deterministic Rules vs. General-Purpose AI (English Guide)](https://datacheck.cc/en/deterministic-vs-ai-data-check)
-- [用 AI 检查论文原始数据靠谱吗？7 大问题与规则对比（中文指南）](https://datacheck.cc/deterministic-vs-ai-data-check)
-- [DataCheck CC 34 Orthogonal Rules (91 Modes) Catalog](https://datacheck.cc/en/rules)
+- [Deterministic Rules vs. General-Purpose AI (English Guide)](https://datacheck.cc/en/deterministic-vs-ai-data-check?src=github)
+- [用 AI 检查论文原始数据靠谱吗？7 大问题与规则对比（中文指南）](https://datacheck.cc/deterministic-vs-ai-data-check?src=github)
+- [DataCheck CC 34 Orthogonal Rules (91 Modes) Catalog](https://datacheck.cc/en/rules?src=github)
+- [Thesis & Dissertation Pre-Submission Source Data Checklist](https://datacheck.cc/en/thesis-source-data-check?src=github) · [硕博学位论文盲审前源数据自查清单](https://datacheck.cc/thesis-source-data-check?src=github)
 - [Full Retracted *Nature*-Portfolio Case Archive (`nature20_retracted_cases/`)](../../nature20_retracted_cases/README.md)
